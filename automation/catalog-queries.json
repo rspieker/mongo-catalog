@@ -36,6 +36,576 @@
 		]
 	},
 	{
+		"name": "text-wildcard",
+		"path": "catalog/query/common/text-wildcard.ts",
+		"exports": [
+			{
+				"name": "textWildcard",
+				"type": "Catalog",
+				"hash": "88169dad0cbca3e901907a4bed4b0f0cec2d55914ab638a5b0d5d198190dd7b2"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-09-29T06:32:10.487Z",
+				"exportName": "textWildcard"
+			}
+		]
+	},
+	{
+		"name": "text-single-field",
+		"path": "catalog/query/common/text-single-field.ts",
+		"exports": [
+			{
+				"name": "textSingleField",
+				"type": "Catalog",
+				"hash": "eed99244c20732e1bd8c6930614be5cdb37a1b883bf256cb31c27e241aeaae3f"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-09-29T06:32:10.518Z",
+				"exportName": "textSingleField"
+			}
+		]
+	},
+	{
+		"name": "text-regex",
+		"path": "catalog/query/common/text-regex.ts",
+		"exports": [
+			{
+				"name": "textRegex",
+				"type": "Catalog",
+				"hash": "a8ca317678991f355505e1acceae0646574ba2f348288c1742961a71dc73ce3b"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-02-16T06:47:07.444Z",
+				"exportName": "textRegex"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-08-29T13:43:14.765Z",
+				"exportName": "textRegex",
+				"before": "e73292ee0e3d031be051eee0e8527546985f5d932ca379fd277ab64abe27e035"
+			}
+		]
+	},
+	{
+		"name": "text-multi-field",
+		"path": "catalog/query/common/text-multi-field.ts",
+		"exports": [
+			{
+				"name": "textMultiField",
+				"type": "Catalog",
+				"hash": "083795f833c02988787a81b7e4203cb88140a2fb4a5b058ad9c565d3631d2c59"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-09-29T06:32:10.652Z",
+				"exportName": "textMultiField"
+			}
+		]
+	},
+	{
+		"name": "text-index-v1",
+		"path": "catalog/query/common/text-index-v1.ts",
+		"exports": [
+			{
+				"name": "textIndexV1",
+				"type": "Catalog",
+				"hash": "054a33bc4709313aa57c720fe8a909a258a3756b2b14a78c90e173fc24ac7bff"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-09-29T06:32:10.670Z",
+				"exportName": "textIndexV1"
+			}
+		]
+	},
+	{
+		"name": "text-contraction",
+		"path": "catalog/query/common/text-contraction.ts",
+		"exports": [
+			{
+				"name": "textContraction",
+				"type": "Catalog",
+				"hash": "c4db703bbc3dd4a46de00fa99994cda8e0c85fa16ba875af6917840f4dfdd8f1"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-09-30T14:13:08.639Z",
+				"exportName": "textContraction"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-09-30T21:06:56.919Z",
+				"exportName": "textContraction",
+				"before": "97ac9bf05e78532d9ec11460074f13cca2286257ab8b4bdaae4c25c01b991a16"
+			}
+		]
+	},
+	{
+		"name": "null-bytes",
+		"path": "catalog/query/common/null-bytes.ts",
+		"exports": [
+			{
+				"name": "nullBytes",
+				"type": "Catalog",
+				"hash": "92536993547fdffec5c18c52963259a9a380d9fe358023736d5fd8b047748c0e"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-09-06T17:44:17.711Z",
+				"exportName": "nullBytes"
+			}
+		]
+	},
+	{
+		"name": "nested-equality",
+		"path": "catalog/query/common/nested-equality.ts",
+		"exports": [
+			{
+				"name": "nestedEquality",
+				"type": "Catalog",
+				"hash": "1fb60fd0733e971c36368a1efc8ec4e9f84b11f3af8884885d76d88cdc83caaa"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-09-06T17:15:00.603Z",
+				"exportName": "nestedEquality"
+			}
+		]
+	},
+	{
+		"name": "modulo",
+		"path": "catalog/query/common/modulo.ts",
+		"exports": [
+			{
+				"name": "modulo",
+				"type": "Catalog",
+				"hash": "8ae40d9637d7b014884f0cf160571fb22f0a492f9c351823833ea727f1b38cbb"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-02-16T06:47:07.542Z",
+				"exportName": "modulo"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-08-29T13:43:14.794Z",
+				"exportName": "modulo",
+				"before": "a69a9800019c589f3cc9c34ace44715c4526225fdf0ad6adb32c438bf730956f"
+			}
+		]
+	},
+	{
+		"name": "misc",
+		"path": "catalog/query/common/misc.ts",
+		"exports": [
+			{
+				"name": "misc",
+				"type": "Catalog",
+				"hash": "7c1225181a213a8cf8b216bb4be8ed9b064a0178eb89f54a5f093385c836fb02"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-02-16T06:47:07.637Z",
+				"exportName": "misc"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-08-29T13:43:14.856Z",
+				"exportName": "misc",
+				"before": "829978b59c15e7fc6ab19dca729b74e9f2a3338f8994e54ed30d76841779123f"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-09-06T20:39:26.332Z",
+				"exportName": "misc",
+				"before": "16a6f7c5a4588401b1220303e2e07cc04cb34cfd344293052a53b0c092fd1d14"
+			}
+		]
+	},
+	{
+		"name": "logical",
+		"path": "catalog/query/common/logical.ts",
+		"exports": [
+			{
+				"name": "logical",
+				"type": "Catalog",
+				"hash": "1b58b2cdcc56495787449003cbdc885c130269cb42f11c0d34ab0af0efc1f13d"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-02-13T07:34:25.760Z",
+				"exportName": "logical"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-08-29T13:43:14.911Z",
+				"exportName": "logical",
+				"before": "124e2ae3eb5570c1fc1864ae9c0253f061691604180557ab0b4351f5002d8bca"
+			}
+		]
+	},
+	{
+		"name": "geo",
+		"path": "catalog/query/common/geo.ts",
+		"exports": [
+			{
+				"name": "geo",
+				"type": "Catalog",
+				"hash": "a745285332ca59fbefcbe365e14061742dfd7e2f8eafbd41bfa0b3c0102c4046"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-02-16T06:47:07.843Z",
+				"exportName": "geo"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-02-16T07:02:14.705Z",
+				"exportName": "geo",
+				"before": "dce2518f4e787a22752cfd2800420c99294e99fde303223d2ccf1c7718a4a3d9"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-05-08T19:15:00.028Z",
+				"exportName": "geo",
+				"before": "5e73261ecdd69cc690e436610e0c43a3ac7d4a599a56be4fdde9efc003ca76c5"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-08-29T13:43:14.959Z",
+				"exportName": "geo",
+				"before": "ba0ca31688758838cc70cee42a85c63e1b11f181fa212724e39b033bb088c66c"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-09-13T12:14:11.043Z",
+				"exportName": "geo",
+				"before": "b27b34928282d32b653956295e089bf3a3a5bbca81c2c5bac2cf1f3443a64eda"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-09-13T14:57:06.349Z",
+				"exportName": "geo",
+				"before": "60da90ab7432427e3ece766c13c0af388c80b852b382f9e0b869ceee9a93958d"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-09-13T15:03:30.660Z",
+				"exportName": "geo",
+				"before": "b42b209a66f9ad5886ca91402a214b3da3e13a1613a238b24488bc158a1c3521"
+			}
+		]
+	},
+	{
+		"name": "geo-within-intersects-matrix",
+		"path": "catalog/query/common/geo-within-intersects-matrix.ts",
+		"exports": [
+			{
+				"name": "geoWithinIntersectsMatrix",
+				"type": "Catalog",
+				"hash": "c95debd5fb43b24f18666f76e73bc317966b2f2060be673d3c2fb8bc75fc6ead"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-09-22T13:46:27.001Z",
+				"exportName": "geoWithinIntersectsMatrix"
+			}
+		]
+	},
+	{
+		"name": "geo-near-matrix",
+		"path": "catalog/query/common/geo-near-matrix.ts",
+		"exports": [
+			{
+				"name": "geoNearMatrix",
+				"type": "Catalog",
+				"hash": "54c5556ee6fa0601a062fc1b4688175661f2bf4f3cbb84d168c5c42e69b9bb32"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-09-18T10:50:43.691Z",
+				"exportName": "geoNearMatrix"
+			}
+		]
+	},
+	{
+		"name": "geo-near-geometry",
+		"path": "catalog/query/common/geo-near-geometry.ts",
+		"exports": [
+			{
+				"name": "geoNearGeometry",
+				"type": "Catalog",
+				"hash": "6b48a19627a559e5330a03ea63484c5beadca46eefb8dcfb4511b38053305375"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-09-18T14:49:04.409Z",
+				"exportName": "geoNearGeometry"
+			}
+		]
+	},
+	{
+		"name": "geo-boundary-overlap",
+		"path": "catalog/query/common/geo-boundary-overlap.ts",
+		"exports": [
+			{
+				"name": "geoBoundaryOverlap",
+				"type": "Catalog",
+				"hash": "cf13617638c2d90bc77496be4367ca252085014af7123960763de1cdd4d1460a"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-09-24T22:48:46.762Z",
+				"exportName": "geoBoundaryOverlap"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-09-25T07:09:17.311Z",
+				"exportName": "geoBoundaryOverlap",
+				"before": "30709084bf9b0fb81fed513d071992b32ffbd60cac0972e5034e0e51a23b60ca"
+			}
+		]
+	},
+	{
+		"name": "geo-antipodal",
+		"path": "catalog/query/common/geo-antipodal.ts",
+		"exports": [
+			{
+				"name": "geoAntipodal",
+				"type": "Catalog",
+				"hash": "95df0efafddac3e95673562cfcd00a7637e210fde67bbe4b7c90379b5c9c2021"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-08-31T16:25:22.085Z",
+				"exportName": "geoAntipodal"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-09-09T06:47:21.047Z",
+				"exportName": "geoAntipodal",
+				"before": "b6cb8cb6a50e27570600a738b457895694f15a199e13ff512df73ed1dfdf21d7"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-09-09T15:07:10.367Z",
+				"exportName": "geoAntipodal",
+				"before": "cb1eadd60f1990c007d12f4c43c0e7d54dd1d1eb0dbf4ab0e8a34301ebfb0b5a"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-09-12T18:32:14.296Z",
+				"exportName": "geoAntipodal",
+				"before": "7554260bbc4fb18b95d0626193646167ba19911bafe6c6b60fb7d57e16d5e248"
+			}
+		]
+	},
+	{
+		"name": "expr",
+		"path": "catalog/query/common/expr.ts",
+		"exports": [
+			{
+				"name": "expr",
+				"type": "Catalog",
+				"hash": "d933a2a9913694154a262d7343bf901d4a0a231716b8afb24c2e3ce3d176a039"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-02-16T06:47:07.961Z",
+				"exportName": "expr"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-08-29T13:43:15.018Z",
+				"exportName": "expr",
+				"before": "74919c2bc49bf7bf6977ac8563457b804619068a6e5e1fe00aea50468d06b569"
+			}
+		]
+	},
+	{
+		"name": "evaluation",
+		"path": "catalog/query/common/evaluation.ts",
+		"exports": [
+			{
+				"name": "evaluation",
+				"type": "Catalog",
+				"hash": "4284403ec5b206b8aab3ab3246755dda6e702bcff15ba8b055aed7d1d29c4073"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-02-13T07:34:25.762Z",
+				"exportName": "evaluation"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-08-29T13:43:15.018Z",
+				"exportName": "evaluation",
+				"before": "67b6bb601e84b95b9701692fbd39a5fb7e75a8c5a6e5f62090a39288b1285d0f"
+			}
+		]
+	},
+	{
+		"name": "element",
+		"path": "catalog/query/common/element.ts",
+		"exports": [
+			{
+				"name": "element",
+				"type": "Catalog",
+				"hash": "bd5572f21baeeb650a9979de051955e981537b12e23e42130a05e6c0b9f5421c"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-02-13T07:34:25.865Z",
+				"exportName": "element"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-08-29T13:43:15.053Z",
+				"exportName": "element",
+				"before": "4818a5ac4caad9cca3c40d06c8093bc2305b1adcbbfe5ed94101d159731039a2"
+			}
+		]
+	},
+	{
+		"name": "comparison",
+		"path": "catalog/query/common/comparison.ts",
+		"exports": [
+			{
+				"name": "comparison",
+				"type": "Catalog",
+				"hash": "73fbfc1885a6369b0fb16c79701cb663ea94dd37ec45c44308031e2888321d4e"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-02-13T07:34:25.952Z",
+				"exportName": "comparison"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-08-29T13:43:15.084Z",
+				"exportName": "comparison",
+				"before": "e5aeef8db811ce1736c8a23d47311d12a783ff6828080b02b5263b51c641d961"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-09-06T20:39:26.642Z",
+				"exportName": "comparison",
+				"before": "6fc5eb75722112f8bcef6200879e0aeef1407839efee21ce5b0833ef7c44d1f8"
+			}
+		]
+	},
+	{
+		"name": "bitwise",
+		"path": "catalog/query/common/bitwise.ts",
+		"exports": [
+			{
+				"name": "bitwise",
+				"type": "Catalog",
+				"hash": "73e487e09e8b8e633545d2d54877846003281fa4ef855927926c4ab281b81114"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-02-16T06:47:08.210Z",
+				"exportName": "bitwise"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-05-08T19:15:00.223Z",
+				"exportName": "bitwise",
+				"before": "03a11828156aa7e7385cec14b99b5b1268487f42140cbdf87a465484b9a6d0a5"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-08-29T13:43:15.120Z",
+				"exportName": "bitwise",
+				"before": "0e1ef3f328f26b6e48d5269c5d8130ccbaf02709e158cf7023eac4ca9a919664"
+			}
+		]
+	},
+	{
+		"name": "array",
+		"path": "catalog/query/common/array.ts",
+		"exports": [
+			{
+				"name": "array",
+				"type": "Catalog",
+				"hash": "2b516bf3baaa3bc5317c13639024fa377ec4649f85f9f3434486d02534c85e46"
+			}
+		],
+		"update": [
+			{
+				"type": "INITIAL",
+				"date": "2026-02-13T07:34:26.050Z",
+				"exportName": "array"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-05-08T19:15:00.273Z",
+				"exportName": "array",
+				"before": "1852a3b4c653a2fe0b8eb90abc5aeff334dca724243fd24f1819cd05a7b2b1e5"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-08-29T13:43:15.167Z",
+				"exportName": "array",
+				"before": "958e272e8eeeb0d3297b86765908759ea222ff15b9b3395d932ca752c03b3a40"
+			},
+			{
+				"type": "UPDATE",
+				"date": "2026-09-06T20:39:26.737Z",
+				"exportName": "array",
+				"before": "00c3b0583584014eae059e4f646606e4a0c8ea29b2bffdf089c07582d37f8a1e"
+			}
+		]
+	},
+	{
 		"name": "where",
 		"path": "catalog/query/coverage/where.ts",
 		"exports": [
@@ -3006,576 +3576,6 @@
 				"date": "2026-09-05T11:06:52.661Z",
 				"exportName": "coverage_all",
 				"before": "ce1659aaa42b52ff0a3fa470f001b7b9cf11c28883f6c5f1b7a8e86c4255f9cf"
-			}
-		]
-	},
-	{
-		"name": "text-wildcard",
-		"path": "catalog/query/common/text-wildcard.ts",
-		"exports": [
-			{
-				"name": "textWildcard",
-				"type": "Catalog",
-				"hash": "88169dad0cbca3e901907a4bed4b0f0cec2d55914ab638a5b0d5d198190dd7b2"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-09-29T06:32:10.487Z",
-				"exportName": "textWildcard"
-			}
-		]
-	},
-	{
-		"name": "text-single-field",
-		"path": "catalog/query/common/text-single-field.ts",
-		"exports": [
-			{
-				"name": "textSingleField",
-				"type": "Catalog",
-				"hash": "eed99244c20732e1bd8c6930614be5cdb37a1b883bf256cb31c27e241aeaae3f"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-09-29T06:32:10.518Z",
-				"exportName": "textSingleField"
-			}
-		]
-	},
-	{
-		"name": "text-regex",
-		"path": "catalog/query/common/text-regex.ts",
-		"exports": [
-			{
-				"name": "textRegex",
-				"type": "Catalog",
-				"hash": "a8ca317678991f355505e1acceae0646574ba2f348288c1742961a71dc73ce3b"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-02-16T06:47:07.444Z",
-				"exportName": "textRegex"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-08-29T13:43:14.765Z",
-				"exportName": "textRegex",
-				"before": "e73292ee0e3d031be051eee0e8527546985f5d932ca379fd277ab64abe27e035"
-			}
-		]
-	},
-	{
-		"name": "text-multi-field",
-		"path": "catalog/query/common/text-multi-field.ts",
-		"exports": [
-			{
-				"name": "textMultiField",
-				"type": "Catalog",
-				"hash": "083795f833c02988787a81b7e4203cb88140a2fb4a5b058ad9c565d3631d2c59"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-09-29T06:32:10.652Z",
-				"exportName": "textMultiField"
-			}
-		]
-	},
-	{
-		"name": "text-index-v1",
-		"path": "catalog/query/common/text-index-v1.ts",
-		"exports": [
-			{
-				"name": "textIndexV1",
-				"type": "Catalog",
-				"hash": "054a33bc4709313aa57c720fe8a909a258a3756b2b14a78c90e173fc24ac7bff"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-09-29T06:32:10.670Z",
-				"exportName": "textIndexV1"
-			}
-		]
-	},
-	{
-		"name": "text-contraction",
-		"path": "catalog/query/common/text-contraction.ts",
-		"exports": [
-			{
-				"name": "textContraction",
-				"type": "Catalog",
-				"hash": "c4db703bbc3dd4a46de00fa99994cda8e0c85fa16ba875af6917840f4dfdd8f1"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-09-30T14:13:08.639Z",
-				"exportName": "textContraction"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-09-30T21:06:56.919Z",
-				"exportName": "textContraction",
-				"before": "97ac9bf05e78532d9ec11460074f13cca2286257ab8b4bdaae4c25c01b991a16"
-			}
-		]
-	},
-	{
-		"name": "null-bytes",
-		"path": "catalog/query/common/null-bytes.ts",
-		"exports": [
-			{
-				"name": "nullBytes",
-				"type": "Catalog",
-				"hash": "92536993547fdffec5c18c52963259a9a380d9fe358023736d5fd8b047748c0e"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-09-06T17:44:17.711Z",
-				"exportName": "nullBytes"
-			}
-		]
-	},
-	{
-		"name": "nested-equality",
-		"path": "catalog/query/common/nested-equality.ts",
-		"exports": [
-			{
-				"name": "nestedEquality",
-				"type": "Catalog",
-				"hash": "1fb60fd0733e971c36368a1efc8ec4e9f84b11f3af8884885d76d88cdc83caaa"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-09-06T17:15:00.603Z",
-				"exportName": "nestedEquality"
-			}
-		]
-	},
-	{
-		"name": "modulo",
-		"path": "catalog/query/common/modulo.ts",
-		"exports": [
-			{
-				"name": "modulo",
-				"type": "Catalog",
-				"hash": "8ae40d9637d7b014884f0cf160571fb22f0a492f9c351823833ea727f1b38cbb"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-02-16T06:47:07.542Z",
-				"exportName": "modulo"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-08-29T13:43:14.794Z",
-				"exportName": "modulo",
-				"before": "a69a9800019c589f3cc9c34ace44715c4526225fdf0ad6adb32c438bf730956f"
-			}
-		]
-	},
-	{
-		"name": "misc",
-		"path": "catalog/query/common/misc.ts",
-		"exports": [
-			{
-				"name": "misc",
-				"type": "Catalog",
-				"hash": "7c1225181a213a8cf8b216bb4be8ed9b064a0178eb89f54a5f093385c836fb02"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-02-16T06:47:07.637Z",
-				"exportName": "misc"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-08-29T13:43:14.856Z",
-				"exportName": "misc",
-				"before": "829978b59c15e7fc6ab19dca729b74e9f2a3338f8994e54ed30d76841779123f"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-09-06T20:39:26.332Z",
-				"exportName": "misc",
-				"before": "16a6f7c5a4588401b1220303e2e07cc04cb34cfd344293052a53b0c092fd1d14"
-			}
-		]
-	},
-	{
-		"name": "logical",
-		"path": "catalog/query/common/logical.ts",
-		"exports": [
-			{
-				"name": "logical",
-				"type": "Catalog",
-				"hash": "1b58b2cdcc56495787449003cbdc885c130269cb42f11c0d34ab0af0efc1f13d"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-02-13T07:34:25.760Z",
-				"exportName": "logical"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-08-29T13:43:14.911Z",
-				"exportName": "logical",
-				"before": "124e2ae3eb5570c1fc1864ae9c0253f061691604180557ab0b4351f5002d8bca"
-			}
-		]
-	},
-	{
-		"name": "geo",
-		"path": "catalog/query/common/geo.ts",
-		"exports": [
-			{
-				"name": "geo",
-				"type": "Catalog",
-				"hash": "a745285332ca59fbefcbe365e14061742dfd7e2f8eafbd41bfa0b3c0102c4046"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-02-16T06:47:07.843Z",
-				"exportName": "geo"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-02-16T07:02:14.705Z",
-				"exportName": "geo",
-				"before": "dce2518f4e787a22752cfd2800420c99294e99fde303223d2ccf1c7718a4a3d9"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-05-08T19:15:00.028Z",
-				"exportName": "geo",
-				"before": "5e73261ecdd69cc690e436610e0c43a3ac7d4a599a56be4fdde9efc003ca76c5"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-08-29T13:43:14.959Z",
-				"exportName": "geo",
-				"before": "ba0ca31688758838cc70cee42a85c63e1b11f181fa212724e39b033bb088c66c"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-09-13T12:14:11.043Z",
-				"exportName": "geo",
-				"before": "b27b34928282d32b653956295e089bf3a3a5bbca81c2c5bac2cf1f3443a64eda"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-09-13T14:57:06.349Z",
-				"exportName": "geo",
-				"before": "60da90ab7432427e3ece766c13c0af388c80b852b382f9e0b869ceee9a93958d"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-09-13T15:03:30.660Z",
-				"exportName": "geo",
-				"before": "b42b209a66f9ad5886ca91402a214b3da3e13a1613a238b24488bc158a1c3521"
-			}
-		]
-	},
-	{
-		"name": "geo-within-intersects-matrix",
-		"path": "catalog/query/common/geo-within-intersects-matrix.ts",
-		"exports": [
-			{
-				"name": "geoWithinIntersectsMatrix",
-				"type": "Catalog",
-				"hash": "c95debd5fb43b24f18666f76e73bc317966b2f2060be673d3c2fb8bc75fc6ead"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-09-22T13:46:27.001Z",
-				"exportName": "geoWithinIntersectsMatrix"
-			}
-		]
-	},
-	{
-		"name": "geo-near-matrix",
-		"path": "catalog/query/common/geo-near-matrix.ts",
-		"exports": [
-			{
-				"name": "geoNearMatrix",
-				"type": "Catalog",
-				"hash": "54c5556ee6fa0601a062fc1b4688175661f2bf4f3cbb84d168c5c42e69b9bb32"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-09-18T10:50:43.691Z",
-				"exportName": "geoNearMatrix"
-			}
-		]
-	},
-	{
-		"name": "geo-near-geometry",
-		"path": "catalog/query/common/geo-near-geometry.ts",
-		"exports": [
-			{
-				"name": "geoNearGeometry",
-				"type": "Catalog",
-				"hash": "6b48a19627a559e5330a03ea63484c5beadca46eefb8dcfb4511b38053305375"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-09-18T14:49:04.409Z",
-				"exportName": "geoNearGeometry"
-			}
-		]
-	},
-	{
-		"name": "geo-boundary-overlap",
-		"path": "catalog/query/common/geo-boundary-overlap.ts",
-		"exports": [
-			{
-				"name": "geoBoundaryOverlap",
-				"type": "Catalog",
-				"hash": "cf13617638c2d90bc77496be4367ca252085014af7123960763de1cdd4d1460a"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-09-24T22:48:46.762Z",
-				"exportName": "geoBoundaryOverlap"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-09-25T07:09:17.311Z",
-				"exportName": "geoBoundaryOverlap",
-				"before": "30709084bf9b0fb81fed513d071992b32ffbd60cac0972e5034e0e51a23b60ca"
-			}
-		]
-	},
-	{
-		"name": "geo-antipodal",
-		"path": "catalog/query/common/geo-antipodal.ts",
-		"exports": [
-			{
-				"name": "geoAntipodal",
-				"type": "Catalog",
-				"hash": "95df0efafddac3e95673562cfcd00a7637e210fde67bbe4b7c90379b5c9c2021"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-08-31T16:25:22.085Z",
-				"exportName": "geoAntipodal"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-09-09T06:47:21.047Z",
-				"exportName": "geoAntipodal",
-				"before": "b6cb8cb6a50e27570600a738b457895694f15a199e13ff512df73ed1dfdf21d7"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-09-09T15:07:10.367Z",
-				"exportName": "geoAntipodal",
-				"before": "cb1eadd60f1990c007d12f4c43c0e7d54dd1d1eb0dbf4ab0e8a34301ebfb0b5a"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-09-12T18:32:14.296Z",
-				"exportName": "geoAntipodal",
-				"before": "7554260bbc4fb18b95d0626193646167ba19911bafe6c6b60fb7d57e16d5e248"
-			}
-		]
-	},
-	{
-		"name": "expr",
-		"path": "catalog/query/common/expr.ts",
-		"exports": [
-			{
-				"name": "expr",
-				"type": "Catalog",
-				"hash": "d933a2a9913694154a262d7343bf901d4a0a231716b8afb24c2e3ce3d176a039"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-02-16T06:47:07.961Z",
-				"exportName": "expr"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-08-29T13:43:15.018Z",
-				"exportName": "expr",
-				"before": "74919c2bc49bf7bf6977ac8563457b804619068a6e5e1fe00aea50468d06b569"
-			}
-		]
-	},
-	{
-		"name": "evaluation",
-		"path": "catalog/query/common/evaluation.ts",
-		"exports": [
-			{
-				"name": "evaluation",
-				"type": "Catalog",
-				"hash": "4284403ec5b206b8aab3ab3246755dda6e702bcff15ba8b055aed7d1d29c4073"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-02-13T07:34:25.762Z",
-				"exportName": "evaluation"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-08-29T13:43:15.018Z",
-				"exportName": "evaluation",
-				"before": "67b6bb601e84b95b9701692fbd39a5fb7e75a8c5a6e5f62090a39288b1285d0f"
-			}
-		]
-	},
-	{
-		"name": "element",
-		"path": "catalog/query/common/element.ts",
-		"exports": [
-			{
-				"name": "element",
-				"type": "Catalog",
-				"hash": "bd5572f21baeeb650a9979de051955e981537b12e23e42130a05e6c0b9f5421c"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-02-13T07:34:25.865Z",
-				"exportName": "element"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-08-29T13:43:15.053Z",
-				"exportName": "element",
-				"before": "4818a5ac4caad9cca3c40d06c8093bc2305b1adcbbfe5ed94101d159731039a2"
-			}
-		]
-	},
-	{
-		"name": "comparison",
-		"path": "catalog/query/common/comparison.ts",
-		"exports": [
-			{
-				"name": "comparison",
-				"type": "Catalog",
-				"hash": "73fbfc1885a6369b0fb16c79701cb663ea94dd37ec45c44308031e2888321d4e"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-02-13T07:34:25.952Z",
-				"exportName": "comparison"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-08-29T13:43:15.084Z",
-				"exportName": "comparison",
-				"before": "e5aeef8db811ce1736c8a23d47311d12a783ff6828080b02b5263b51c641d961"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-09-06T20:39:26.642Z",
-				"exportName": "comparison",
-				"before": "6fc5eb75722112f8bcef6200879e0aeef1407839efee21ce5b0833ef7c44d1f8"
-			}
-		]
-	},
-	{
-		"name": "bitwise",
-		"path": "catalog/query/common/bitwise.ts",
-		"exports": [
-			{
-				"name": "bitwise",
-				"type": "Catalog",
-				"hash": "73e487e09e8b8e633545d2d54877846003281fa4ef855927926c4ab281b81114"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-02-16T06:47:08.210Z",
-				"exportName": "bitwise"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-05-08T19:15:00.223Z",
-				"exportName": "bitwise",
-				"before": "03a11828156aa7e7385cec14b99b5b1268487f42140cbdf87a465484b9a6d0a5"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-08-29T13:43:15.120Z",
-				"exportName": "bitwise",
-				"before": "0e1ef3f328f26b6e48d5269c5d8130ccbaf02709e158cf7023eac4ca9a919664"
-			}
-		]
-	},
-	{
-		"name": "array",
-		"path": "catalog/query/common/array.ts",
-		"exports": [
-			{
-				"name": "array",
-				"type": "Catalog",
-				"hash": "2b516bf3baaa3bc5317c13639024fa377ec4649f85f9f3434486d02534c85e46"
-			}
-		],
-		"update": [
-			{
-				"type": "INITIAL",
-				"date": "2026-02-13T07:34:26.050Z",
-				"exportName": "array"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-05-08T19:15:00.273Z",
-				"exportName": "array",
-				"before": "1852a3b4c653a2fe0b8eb90abc5aeff334dca724243fd24f1819cd05a7b2b1e5"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-08-29T13:43:15.167Z",
-				"exportName": "array",
-				"before": "958e272e8eeeb0d3297b86765908759ea222ff15b9b3395d932ca752c03b3a40"
-			},
-			{
-				"type": "UPDATE",
-				"date": "2026-09-06T20:39:26.737Z",
-				"exportName": "array",
-				"before": "00c3b0583584014eae059e4f646606e4a0c8ea29b2bffdf089c07582d37f8a1e"
 			}
 		]
 	}
